@@ -1,3 +1,3 @@
-# bookbot
+# library_bot
 
-BookBot is my first [Boot.dev](https://www.boot.dev) project!
+Library_bot is a bot for library! Simple!
